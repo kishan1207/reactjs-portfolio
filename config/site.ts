@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Kishan Khadela",
   title: "Kishan Khadela — Senior Frontend Engineer",
   description:
-    "Kishan Khadela is a Senior Frontend Engineer from Ahmedabad, India with 4+ years of experience building scalable SaaS dashboards, React.js applications, and enterprise web platforms. Open to remote roles worldwide.",
+    "Kishan Khadela is a Senior Frontend Engineer from Ahmedabad, India with 5+ years of experience building scalable SaaS dashboards, React.js applications, and enterprise web platforms. Open to remote roles worldwide.",
   url: "https://kishan-reactjs.vercel.app",
   ogImage: "/og-image.png",
   links: {
@@ -27,7 +27,7 @@ export const siteConfig = {
   author: {
     name: "Kishan Khadela",
     role: "Senior Frontend Engineer",
-    experience: "4+",
+    experience: "5+",
     location: "Ahmedabad, India",
     availableFor: "Remote roles in US, UK & Europe",
   },

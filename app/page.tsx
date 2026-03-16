@@ -94,7 +94,7 @@ export default function Home() {
         name: "How many years of experience does Kishan Khadela have?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Kishan has 4+ years of professional frontend development experience. He has worked at NinjaTech as Sr. Software Developer (2025-Present), TechCompose Solutions as React.js Developer (2022-2025), and Elsner Technologies as Jr. React.js Developer (2021-2022).",
+          text: "Kishan has 5+ years of professional frontend development experience. He has worked at NinjaTech as Sr. Software Developer (2025-Present), TechCompose Solutions as React.js Developer (2022-2025), and Elsner Technologies as Jr. React.js Developer (2021-2022).",
         },
       },
     ],

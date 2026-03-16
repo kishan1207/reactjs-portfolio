@@ -9,7 +9,7 @@ import { Badge } from "@/components/ui/Badge";
 import { AIHeroBackground } from "@/components/shared/AIHeroBackground";
 
 const stats = [
-  { value: "4+", label: "Years Experience" },
+  { value: "5+", label: "Years Experience" },
   { value: "20+", label: "Projects Delivered" },
   { value: "10+", label: "Happy Clients" },
   { value: "95+", label: "Lighthouse Score" },
@@ -69,7 +69,7 @@ export function Hero() {
             className="mt-6 max-w-2xl text-lg text-foreground-secondary sm:text-xl"
           >
             I&apos;m Kishan Khadela, a Senior Frontend Engineer who turns complex
-            ideas into clean, fast web applications. Over the past 4+ years,
+            ideas into clean, fast web applications. Over the past 5+ years,
             I&apos;ve helped startups and enterprises ship production-ready React.js
             and Next.js products — from SaaS dashboards to multi-tenant
             platforms used by thousands.

@@ -12,11 +12,11 @@ import { Download } from "lucide-react";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Meet Kishan Khadela — a Senior Frontend Engineer from Ahmedabad, India with 4+ years of experience building production React.js, Next.js, and TypeScript applications for SaaS companies worldwide.",
+    "Meet Kishan Khadela — a Senior Frontend Engineer from Ahmedabad, India with 5+ years of experience building production React.js, Next.js, and TypeScript applications for SaaS companies worldwide.",
   openGraph: {
     title: "About Kishan Khadela — Senior Frontend Engineer",
     description:
-      "4+ years building scalable React.js and Next.js web applications for SaaS companies. Currently at NinjaTech. Available for remote roles.",
+      "5+ years building scalable React.js and Next.js web applications for SaaS companies. Currently at NinjaTech. Available for remote roles.",
   },
 };
 

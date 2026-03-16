@@ -34,6 +34,7 @@
     .header .links { margin-top: 8px; font-size: 9pt; color: #444; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
     .header .links a { color: #7c3aed; text-decoration: none; font-weight: 500; }
     .header .links a:hover { text-decoration: underline; }
+    .header .links span { color: #444; }
 
     /* ── Sections ── */
     .section { margin-bottom: 18px; }
@@ -57,6 +58,8 @@
     .job-title { font-weight: 700; font-size: 11pt; color: #1a1a2e; }
     .job-date { font-size: 9.5pt; color: #666; font-weight: 500; }
     .job-company { font-size: 10pt; color: #7c3aed; font-weight: 600; margin-top: 1px; }
+    .job-tech { font-size: 9pt; color: #666; margin-top: 3px; }
+    .job-tech strong { color: #444; }
     .job ul { margin-top: 4px; padding-left: 18px; }
     .job li { color: #333; font-size: 10pt; margin-bottom: 2px; line-height: 1.5; }
     .job .achievements { margin-top: 6px; }
@@ -83,6 +86,10 @@
     .edu-date { font-size: 9.5pt; color: #666; }
     .edu-school { font-size: 10pt; color: #555; }
 
+    /* ── Additional Info ── */
+    .info-bullets { padding-left: 18px; margin-top: 6px; }
+    .info-bullets li { color: #444; font-size: 9.5pt; margin-bottom: 2px; }
+
     /* ── Footer ── */
     .footer { margin-top: 16px; padding-top: 10px; border-top: 1px solid #e5e5e5; font-size: 9pt; color: #888; text-align: center; }
 
@@ -103,12 +110,13 @@
   <div class="header">
     <h1>Kishan Khadela</h1>
     <div class="subtitle">Senior Front-End Developer — React.js / Next.js / TypeScript</div>
-    <div class="location">Ahmedabad, India &bull; Open to Global Remote Opportunities</div>
+    <div class="location">India (Remote) &bull; Open to US / UK / EU Remote Roles</div>
     <div class="links">
       <a href="https://kishan-reactjs.vercel.app">Portfolio</a>
       <a href="https://github.com/kishan1207">GitHub</a>
       <a href="https://www.linkedin.com/in/kishan-reactjs-dev/">LinkedIn</a>
-      <span>kishankhadela1207@gmail.com</span>
+      <span>&bull;</span>
+      <a href="mailto:kishankhadela1207@gmail.com">kishankhadela1207@gmail.com</a>
     </div>
   </div>
 
@@ -116,7 +124,7 @@
   <div class="section summary">
     <div class="section-title">Professional Summary</div>
     <p>
-      Senior Front-End Developer with 4+ years of experience building scalable SaaS applications, enterprise dashboards, and high-performance web platforms using React.js, Next.js, TypeScript, and modern JavaScript frameworks. Specialized in developing complex multi-tenant SaaS products, optimizing front-end performance, and building responsive UI architectures used by thousands of users. Experienced in building data-driven dashboards, real-time systems, and collaborative tools with seamless API integrations. Proven ability to lead frontend development, design scalable component architectures, and improve application performance through code optimization and modern rendering strategies.
+      Senior Front-End Developer with 5+ years of experience building scalable SaaS applications, multi-tenant platforms, and high-performance enterprise dashboards using React.js, Next.js, and TypeScript. Specialized in performance optimization, scalable UI architecture, and seamless REST API integrations. Proven track record of leading frontend development, collaborating closely with backend and product teams, and delivering responsive, production-grade web applications used by thousands of users.
     </p>
   </div>
 
@@ -160,6 +168,7 @@
         <div class="job-date">Feb 2025 — Present</div>
       </div>
       <div class="job-company">NinjaTech &bull; Ahmedabad, India</div>
+      <div class="job-tech"><strong>Tech Stack:</strong> React.js, Next.js, TypeScript, Redux Toolkit, Tailwind CSS, REST APIs</div>
       <ul>
         <li>Develop scalable React.js and Next.js web applications for SaaS platforms and enterprise clients.</li>
         <li>Architect reusable component structures to improve maintainability and development efficiency.</li>
@@ -175,6 +184,7 @@
         <div class="job-date">Mar 2022 — Feb 2025</div>
       </div>
       <div class="job-company">TechCompose Solutions Pvt. Ltd. &bull; Ahmedabad, India</div>
+      <div class="job-tech"><strong>Tech Stack:</strong> React.js, TypeScript, Redux Toolkit, Redux Saga, Material UI, Tailwind CSS, Node.js, PostgreSQL, Firebase</div>
       <ul>
         <li>Led frontend development for multiple SaaS products serving multi-organization and enterprise customers.</li>
         <li>Designed scalable front-end architectures using React.js, TypeScript, and modern state management tools.</li>
@@ -194,6 +204,7 @@
         <div class="job-date">Sep 2021 — Mar 2022</div>
       </div>
       <div class="job-company">Elsner Technologies Pvt. Ltd. &bull; Ahmedabad, India</div>
+      <div class="job-tech"><strong>Tech Stack:</strong> React.js, JavaScript, Bootstrap, CSS3, REST APIs, Git</div>
       <ul>
         <li>Developed responsive UI components using React.js, Bootstrap, and modern JavaScript practices.</li>
         <li>Integrated REST APIs to build dynamic single-page applications.</li>
@@ -218,7 +229,7 @@
         <li>Built responsive SaaS dashboard with advanced search, filtering, and custom tagging systems.</li>
         <li>Developed Chrome Extension integration for capturing ads directly from social platforms.</li>
         <li>Integrated real-time notifications using Pusher for team collaboration.</li>
-        <li>Optimized frontend performance to support 10,000+ concurrent users.</li>
+        <li>Optimized frontend performance to support 10,000+ users with smooth UI interactions.</li>
       </ul>
     </div>
 
@@ -282,7 +293,7 @@
     <div class="edu-school">Dr. Subhash Technical Campus, Junagadh &bull; Grade: First Class</div>
   </div>
 
-  <!-- ══════════════ AVAILABILITY ══════════════ -->
+  <!-- ══════════════ ADDITIONAL INFORMATION ══════════════ -->
   <div class="section">
     <div class="section-title">Additional Information</div>
     <div class="skills-grid">
@@ -292,9 +303,24 @@
       <div class="label">GitHub</div>
       <div class="value"><a href="https://github.com/kishan1207">github.com/kishan1207</a></div>
 
+      <div class="label">LinkedIn</div>
+      <div class="value"><a href="https://www.linkedin.com/in/kishan-reactjs-dev/">linkedin.com/in/kishan-reactjs-dev</a></div>
+
+      <div class="label">Email</div>
+      <div class="value"><a href="mailto:kishankhadela1207@gmail.com">kishankhadela1207@gmail.com</a></div>
+
       <div class="label">Remote</div>
-      <div class="value">Available for remote roles with US, UK & European timezone overlap (IST)</div>
+      <div class="value">Available for US, UK &amp; EU remote roles with IST timezone overlap</div>
+
+      <div class="label">Notice Period</div>
+      <div class="value">____________</div>
     </div>
+
+    <ul class="info-bullets">
+      <li>Remote collaboration using Slack, Jira, Asana, and async communication tools</li>
+      <li>Agile development workflows (Scrum, sprint planning, retrospectives)</li>
+      <li>Cross-functional teamwork with designers, backend engineers, and product managers</li>
+    </ul>
   </div>
 
   <div class="footer">

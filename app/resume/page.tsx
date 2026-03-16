@@ -16,11 +16,11 @@ import { skills, skillCategories } from "@/data/skills";
 export const metadata: Metadata = {
   title: "Resume",
   description:
-    "Kishan Khadela's professional resume — Senior Frontend Engineer with 4+ years of experience in React.js, Next.js, TypeScript, and SaaS platforms.",
+    "Kishan Khadela's professional resume — Senior Frontend Engineer with 5+ years of experience in React.js, Next.js, TypeScript, and SaaS platforms.",
   openGraph: {
     title: "Resume — Kishan Khadela | Senior Frontend Engineer",
     description:
-      "4+ years building production React.js and Next.js applications for SaaS companies.",
+      "5+ years building production React.js and Next.js applications for SaaS companies.",
   },
 };
 
@@ -42,7 +42,7 @@ export default function ResumePage() {
             <div className="flex flex-col items-center text-center">
               <SectionHeading
                 title="Resume"
-                subtitle="Senior Frontend Engineer — 4+ years of experience building scalable web applications"
+                subtitle="Senior Frontend Engineer — 5+ years of experience building scalable web applications"
               />
               <Button href="/resume/kishan-resume.html" size="lg" external>
                 <Download size={18} />
@@ -61,7 +61,7 @@ export default function ResumePage() {
                 Professional Summary
               </h2>
               <p className="text-foreground-secondary leading-relaxed">
-                Frontend engineer with 4+ years of experience building
+                Frontend engineer with 5+ years of experience building
                 production web applications that people rely on every day. I
                 specialize in React.js, Next.js, and TypeScript — creating
                 responsive, performant interfaces for SaaS platforms, analytics

@@ -15,7 +15,7 @@ const infoCards = [
   {
     icon: Briefcase,
     label: "Experience",
-    value: "4+ Years",
+    value: "5+ Years",
   },
   {
     icon: Target,
@@ -50,7 +50,7 @@ export function About() {
           >
             <p>
               Hi, I&apos;m Kishan — a frontend engineer who genuinely enjoys
-              building things that people use every day. Over the past 4+ years,
+              building things that people use every day. Over the past 5+ years,
               I&apos;ve focused on{" "}
               <strong className="text-foreground">React.js</strong>,{" "}
               <strong className="text-foreground">Next.js</strong>, and{" "}

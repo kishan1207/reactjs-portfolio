@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kishan Khadela — Senior Front-End Developer Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #1a1a2e;
+      background: #fff;
+      font-size: 10.5pt;
+      line-height: 1.5;
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 40px 48px;
+    }
+
+    @media print {
+      body { padding: 24px 32px; font-size: 10pt; }
+      .no-print { display: none; }
+      a { color: #1a1a2e; text-decoration: none; }
+    }
+
+    /* ── Header ── */
+    .header { text-align: center; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 2px solid #7c3aed; }
+    .header h1 { font-size: 22pt; font-weight: 700; color: #1a1a2e; letter-spacing: -0.5px; }
+    .header .subtitle { font-size: 11pt; color: #7c3aed; font-weight: 600; margin-top: 2px; }
+    .header .location { font-size: 9.5pt; color: #555; margin-top: 4px; }
+    .header .links { margin-top: 8px; font-size: 9pt; color: #444; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+    .header .links a { color: #7c3aed; text-decoration: none; font-weight: 500; }
+    .header .links a:hover { text-decoration: underline; }
+
+    /* ── Sections ── */
+    .section { margin-bottom: 18px; }
+    .section-title {
+      font-size: 11pt; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 1.2px; color: #7c3aed; margin-bottom: 8px;
+      padding-bottom: 4px; border-bottom: 1px solid #e5e5e5;
+    }
+
+    /* ── Summary ── */
+    .summary p { color: #333; font-size: 10.5pt; line-height: 1.6; }
+
+    /* ── Skills ── */
+    .skills-grid { display: grid; grid-template-columns: 140px 1fr; gap: 4px 12px; }
+    .skills-grid .label { font-weight: 600; color: #1a1a2e; font-size: 9.5pt; }
+    .skills-grid .value { color: #444; font-size: 9.5pt; }
+
+    /* ── Experience ── */
+    .job { margin-bottom: 14px; }
+    .job-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; }
+    .job-title { font-weight: 700; font-size: 11pt; color: #1a1a2e; }
+    .job-date { font-size: 9.5pt; color: #666; font-weight: 500; }
+    .job-company { font-size: 10pt; color: #7c3aed; font-weight: 600; margin-top: 1px; }
+    .job ul { margin-top: 4px; padding-left: 18px; }
+    .job li { color: #333; font-size: 10pt; margin-bottom: 2px; line-height: 1.5; }
+    .job .achievements { margin-top: 6px; }
+    .job .achievements-title { font-weight: 600; font-size: 9.5pt; color: #1a1a2e; }
+
+    /* ── Projects ── */
+    .project { margin-bottom: 12px; }
+    .project-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; }
+    .project-name { font-weight: 700; font-size: 10.5pt; color: #1a1a2e; }
+    .project-users { font-size: 9pt; color: #7c3aed; font-weight: 600; }
+    .project-desc { font-size: 9.5pt; color: #555; margin-top: 1px; font-style: italic; }
+    .project-tech { font-size: 9pt; color: #666; margin-top: 2px; }
+    .project-tech strong { color: #444; }
+    .project ul { margin-top: 3px; padding-left: 18px; }
+    .project li { color: #333; font-size: 9.5pt; margin-bottom: 1px; line-height: 1.45; }
+
+    /* ── Key Achievements ── */
+    .achievements-list { padding-left: 18px; }
+    .achievements-list li { color: #333; font-size: 10pt; margin-bottom: 3px; line-height: 1.5; }
+
+    /* ── Education ── */
+    .edu-header { display: flex; justify-content: space-between; align-items: baseline; }
+    .edu-degree { font-weight: 700; font-size: 10.5pt; color: #1a1a2e; }
+    .edu-date { font-size: 9.5pt; color: #666; }
+    .edu-school { font-size: 10pt; color: #555; }
+
+    /* ── Footer ── */
+    .footer { margin-top: 16px; padding-top: 10px; border-top: 1px solid #e5e5e5; font-size: 9pt; color: #888; text-align: center; }
+
+    /* ── Print button ── */
+    .print-btn {
+      position: fixed; bottom: 24px; right: 24px; background: #7c3aed; color: #fff;
+      border: none; padding: 12px 24px; border-radius: 8px; font-weight: 600;
+      font-size: 14px; cursor: pointer; box-shadow: 0 4px 12px rgba(124,58,237,0.3);
+    }
+    .print-btn:hover { background: #6d28d9; }
+  </style>
+</head>
+<body>
+
+  <button class="print-btn no-print" onclick="window.print()">Save as PDF</button>
+
+  <!-- ══════════════ HEADER ══════════════ -->
+  <div class="header">
+    <h1>Kishan Khadela</h1>
+    <div class="subtitle">Senior Front-End Developer — React.js / Next.js / TypeScript</div>
+    <div class="location">Ahmedabad, India &bull; Open to Global Remote Opportunities</div>
+    <div class="links">
+      <a href="https://kishan-reactjs.vercel.app">Portfolio</a>
+      <a href="https://github.com/kishan1207">GitHub</a>
+      <a href="https://www.linkedin.com/in/kishan-reactjs-dev/">LinkedIn</a>
+      <span>kishankhadela1207@gmail.com</span>
+    </div>
+  </div>
+
+  <!-- ══════════════ SUMMARY ══════════════ -->
+  <div class="section summary">
+    <div class="section-title">Professional Summary</div>
+    <p>
+      Senior Front-End Developer with 4+ years of experience building scalable SaaS applications, enterprise dashboards, and high-performance web platforms using React.js, Next.js, TypeScript, and modern JavaScript frameworks. Specialized in developing complex multi-tenant SaaS products, optimizing front-end performance, and building responsive UI architectures used by thousands of users. Experienced in building data-driven dashboards, real-time systems, and collaborative tools with seamless API integrations. Proven ability to lead frontend development, design scalable component architectures, and improve application performance through code optimization and modern rendering strategies.
+    </p>
+  </div>
+
+  <!-- ══════════════ SKILLS ══════════════ -->
+  <div class="section">
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-grid">
+      <div class="label">Languages</div>
+      <div class="value">JavaScript (ES6+), TypeScript, HTML5, CSS3</div>
+
+      <div class="label">Frameworks</div>
+      <div class="value">React.js, Next.js, Redux, Redux Toolkit, Redux Saga, React Router</div>
+
+      <div class="label">UI Libraries</div>
+      <div class="value">Material UI, Chakra UI, Bootstrap, Tailwind CSS, Styled Components</div>
+
+      <div class="label">Backend & APIs</div>
+      <div class="value">REST API Integration, Firebase, Node.js, Express.js</div>
+
+      <div class="label">Databases</div>
+      <div class="value">MongoDB, PostgreSQL, Firebase Firestore</div>
+
+      <div class="label">DevOps</div>
+      <div class="value">CI/CD Pipelines, Firebase Hosting, AWS (EC2), Digital Ocean</div>
+
+      <div class="label">Version Control</div>
+      <div class="value">Git, GitHub, GitLab, Bitbucket</div>
+
+      <div class="label">Tools</div>
+      <div class="value">Jira, Asana, Slack, Webpack, JWT Authentication</div>
+    </div>
+  </div>
+
+  <!-- ══════════════ EXPERIENCE ══════════════ -->
+  <div class="section">
+    <div class="section-title">Professional Experience</div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">Senior Software Developer</div>
+        <div class="job-date">Feb 2025 — Present</div>
+      </div>
+      <div class="job-company">NinjaTech &bull; Ahmedabad, India</div>
+      <ul>
+        <li>Develop scalable React.js and Next.js web applications for SaaS platforms and enterprise clients.</li>
+        <li>Architect reusable component structures to improve maintainability and development efficiency.</li>
+        <li>Optimize frontend performance using code splitting, lazy loading, and efficient rendering strategies.</li>
+        <li>Collaborate with backend engineers to integrate complex APIs and business workflows.</li>
+        <li>Ensure responsive UI/UX standards across modern browsers and devices.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">React.js Developer</div>
+        <div class="job-date">Mar 2022 — Feb 2025</div>
+      </div>
+      <div class="job-company">TechCompose Solutions Pvt. Ltd. &bull; Ahmedabad, India</div>
+      <ul>
+        <li>Led frontend development for multiple SaaS products serving multi-organization and enterprise customers.</li>
+        <li>Designed scalable front-end architectures using React.js, TypeScript, and modern state management tools.</li>
+        <li>Built reusable component libraries used across multiple internal and client products.</li>
+        <li>Implemented CI/CD pipelines and Firebase hosting deployments for automated release workflows.</li>
+        <li>Worked closely with backend teams to design APIs and system architecture for scalable platforms.</li>
+      </ul>
+      <div class="achievements">
+        <span class="achievements-title">Key Achievements:</span>
+        Improved Lighthouse scores to 95+. Reduced page load time via code splitting and lazy loading. Built complex dashboard interfaces and data visualization systems.
+      </div>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">Jr. React.js Developer</div>
+        <div class="job-date">Sep 2021 — Mar 2022</div>
+      </div>
+      <div class="job-company">Elsner Technologies Pvt. Ltd. &bull; Ahmedabad, India</div>
+      <ul>
+        <li>Developed responsive UI components using React.js, Bootstrap, and modern JavaScript practices.</li>
+        <li>Integrated REST APIs to build dynamic single-page applications.</li>
+        <li>Worked with Git-based version control and participated in collaborative development workflows.</li>
+        <li>Conducted cross-browser UI testing and debugging to ensure application reliability.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ══════════════ PROJECTS ══════════════ -->
+  <div class="section">
+    <div class="section-title">Key Projects</div>
+
+    <div class="project">
+      <div class="project-header">
+        <div class="project-name">AdVault — SaaS Marketing Intelligence Platform</div>
+        <div class="project-users">10,000+ users</div>
+      </div>
+      <div class="project-desc">SaaS platform for marketing teams to collect, organize, and collaborate on ad inspiration from Facebook and Instagram.</div>
+      <div class="project-tech"><strong>Tech:</strong> React.js, TypeScript, Redux Toolkit, Redux Saga, Tailwind CSS, Material UI, Node.js, MongoDB</div>
+      <ul>
+        <li>Built responsive SaaS dashboard with advanced search, filtering, and custom tagging systems.</li>
+        <li>Developed Chrome Extension integration for capturing ads directly from social platforms.</li>
+        <li>Integrated real-time notifications using Pusher for team collaboration.</li>
+        <li>Optimized frontend performance to support 10,000+ concurrent users.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-header">
+        <div class="project-name">WorkPulse HRMS — Multi-Tenant SaaS HR Platform</div>
+      </div>
+      <div class="project-desc">SaaS-first HRMS with employee management, attendance, leave tracking, and task management for multiple organizations.</div>
+      <div class="project-tech"><strong>Tech:</strong> React.js, Material UI, Node.js, PostgreSQL</div>
+      <ul>
+        <li>Led frontend development and designed scalable multi-tenant architecture.</li>
+        <li>Built reusable React component library for consistency across complex modules.</li>
+        <li>Implemented CI/CD pipelines and Firebase hosting for automated deployments.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-header">
+        <div class="project-name">ShieldOps Admin — Enterprise Security Operations Platform</div>
+      </div>
+      <div class="project-desc">Enterprise admin system for managing clients, inspectors, security officers, and compliance workflows.</div>
+      <div class="project-tech"><strong>Tech:</strong> React.js, Tailwind CSS, Node.js, PostgreSQL</div>
+      <ul>
+        <li>Built scalable admin interfaces for multi-role user management and operational workflows.</li>
+        <li>Developed reporting dashboards for audits, inspections, and compliance tracking.</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="project-header">
+        <div class="project-name">DentaLedger — Financial Analytics for Dental Practices</div>
+      </div>
+      <div class="project-desc">Financial management platform with QuickBooks integration for dental practice income and expense analytics.</div>
+      <div class="project-tech"><strong>Tech:</strong> React.js, Node.js, PostgreSQL</div>
+      <ul>
+        <li>Built financial dashboards with data visualization for income and expense tracking.</li>
+        <li>Integrated QuickBooks APIs for seamless financial data synchronization.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ══════════════ KEY ACHIEVEMENTS ══════════════ -->
+  <div class="section">
+    <div class="section-title">Key Achievements</div>
+    <ul class="achievements-list">
+      <li>Built SaaS dashboards used by <strong>10,000+ users</strong> globally.</li>
+      <li>Achieved <strong>95+ Lighthouse performance scores</strong> through frontend optimization techniques.</li>
+      <li>Designed <strong>reusable React component libraries</strong> used across multiple SaaS platforms.</li>
+      <li>Led frontend development on <strong>multi-tenant SaaS architecture</strong> systems.</li>
+      <li>Built a <strong>Chrome Extension</strong> for cross-platform ad collection with real-time sync.</li>
+    </ul>
+  </div>
+
+  <!-- ══════════════ EDUCATION ══════════════ -->
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div class="edu-header">
+      <div class="edu-degree">Bachelor of Engineering — Information Technology</div>
+      <div class="edu-date">Jun 2016 — Jun 2019</div>
+    </div>
+    <div class="edu-school">Dr. Subhash Technical Campus, Junagadh &bull; Grade: First Class</div>
+  </div>
+
+  <!-- ══════════════ AVAILABILITY ══════════════ -->
+  <div class="section">
+    <div class="section-title">Additional Information</div>
+    <div class="skills-grid">
+      <div class="label">Portfolio</div>
+      <div class="value"><a href="https://kishan-reactjs.vercel.app">kishan-reactjs.vercel.app</a></div>
+
+      <div class="label">GitHub</div>
+      <div class="value"><a href="https://github.com/kishan1207">github.com/kishan1207</a></div>
+
+      <div class="label">Remote</div>
+      <div class="value">Available for remote roles with US, UK & European timezone overlap (IST)</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    Kishan Khadela &bull; kishankhadela1207@gmail.com &bull; kishan-reactjs.vercel.app
+  </div>
+
+</body>
+</html>

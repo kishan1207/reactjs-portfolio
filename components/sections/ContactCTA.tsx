@@ -47,13 +47,13 @@ export function ContactCTA() {
                 <ArrowRight size={18} />
               </Button>
               <Button
-                href="/resume/kishan-resume.pdf"
+                href="/resume/kishan-resume.html"
                 variant="secondary"
                 size="lg"
-                download
+                external
               >
                 <Download size={18} />
-                Download Resume
+                View Resume
               </Button>
             </div>
 

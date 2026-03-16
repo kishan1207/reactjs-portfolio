@@ -44,7 +44,7 @@ export default function ResumePage() {
                 title="Resume"
                 subtitle="Senior Frontend Engineer — 4+ years of experience building scalable web applications"
               />
-              <Button href="/resume/kishan-resume.pdf" download size="lg">
+              <Button href="/resume/kishan-resume.html" size="lg" external>
                 <Download size={18} />
                 Download PDF Resume
               </Button>
@@ -181,7 +181,7 @@ export default function ResumePage() {
               Download my full resume or get in touch directly.
             </p>
             <div className="mt-6 flex justify-center gap-4">
-              <Button href="/resume/kishan-resume.pdf" download>
+              <Button href="/resume/kishan-resume.html" external>
                 <Download size={16} />
                 Download Resume
               </Button>

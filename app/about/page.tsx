@@ -103,9 +103,9 @@ export default function AboutPage() {
 
             {/* Download Resume CTA */}
             <div className="mt-8 text-center">
-              <Button href="/resume/kishan-resume.pdf" download size="lg">
+              <Button href="/resume/kishan-resume.html" external size="lg">
                 <Download size={18} />
-                Download Resume
+                View Resume
               </Button>
             </div>
           </Container>
